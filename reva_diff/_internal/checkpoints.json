@@ -1,0 +1,88 @@
+{
+  "components": {
+    "g1_selector": {
+      "file": "generator.ckpt",
+      "name": "g1_selector.ckpt",
+      "sha256": "452c4e0dd328c49b981f3fd5ed13eb1c6a2b0f3a9486adf43b40a5645ed543b1",
+      "aliases": [
+        "weights/g1_selector.ckpt",
+        "ckpts/proposal_context.ckpt",
+        "ckpts/diffusiondrivev2_sel.ckpt"
+      ]
+    },
+    "g2_context_encoder": {
+      "file": "generator.ckpt",
+      "name": "g2_context_encoder.ckpt",
+      "sha256": "aff32e837fe46b048677606d1eda9f6539c7d6e4693be80300e85f5e57e39092",
+      "aliases": [
+        "weights/g2_context_encoder.ckpt",
+        "ckpts/policy_context.ckpt",
+        "ckpts/diffusiondrivev2_rl.ckpt"
+      ]
+    },
+    "g2": {
+      "file": "generator.ckpt",
+      "name": "g2.ckpt",
+      "sha256": "fedbb205c5b1d11f9e259b53c1c56f7f0c7d136c6b551831f5e390a9662d1c78",
+      "aliases": [
+        "weights/g2.ckpt",
+        "g2_full_selector_evaluation/selected_g2.ckpt"
+      ]
+    },
+    "backbone": {
+      "file": "generator.ckpt",
+      "name": "backbone.bin",
+      "sha256": "f6c1d7785b5d0e796a83f9643fe2cb952ac95740daa9fb2d5c8c6514fdadaeb3",
+      "aliases": [
+        "weights/backbone.bin",
+        "ckpts/resnet34.a1_in1k/pytorch_model.bin"
+      ]
+    },
+    "world": {
+      "file": "scorer.ckpt",
+      "name": "world.ckpt",
+      "sha256": "22f7e88021377503ac6c1cd2ff90ad1ae4b7a6219ef6c5240aff02e68720ad32",
+      "aliases": [
+        "weights/world.ckpt",
+        "unified_world_joint15_20261109/epoch_003.ckpt",
+        "unified_bev_scorer_start_20261109/world_epoch003.ckpt"
+      ]
+    },
+    "native": {
+      "file": "scorer.ckpt",
+      "name": "native.ckpt",
+      "sha256": "29aa7f79cc81d082831ccb17c7c8ce7b490c1a98ffa17055a770230e71973921",
+      "aliases": [
+        "weights/native.ckpt",
+        "world_bev_scorer_native05m_20261110/epoch_002_raw.ckpt"
+      ]
+    },
+    "motion": {
+      "file": "scorer.ckpt",
+      "name": "motion.ckpt",
+      "sha256": "9a82346b791685557acc0d020a63045d4e71cb4d7b6bc6f085a0a5d117c69cc3",
+      "aliases": [
+        "weights/motion.ckpt",
+        "unified_motion_repairs_20261111/typed/best.ckpt"
+      ]
+    },
+    "pair": {
+      "file": "scorer.ckpt",
+      "name": "pair.ckpt",
+      "sha256": "d5cd911df38afb828ecf62b75ae8f530319832fa95cc466ef439bd08ac46442a",
+      "aliases": [
+        "weights/pair.ckpt",
+        "balanced_pair_structures_20261113/top_trial_0098.ckpt"
+      ]
+    },
+    "zero": {
+      "file": "scorer.ckpt",
+      "name": "zero.ckpt",
+      "sha256": "a0cb25f8f40d6c0c35d136b4f0c48306dcd4e62f3a20831c9074926d9e3aba26",
+      "aliases": [
+        "weights/zero.ckpt",
+        "native949221_runtime/zero357.ckpt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "model": {
+      "base_config": {
+        "architecture": "full",
+        "temporal_dim": 128,
+        "temporal_layers": 2,
+        "temporal_heads": 4,
+        "dropout": 0.25,
+        "attention_dropout": 0.2,
+        "feature_dropout": 0.05,
+        "use_temporal": true,
+        "use_footprint": true,
+        "use_context": true
+      },
+      "dropout": null,
+      "attention_dropout": null,
+      "feature_dropout": null
+    },
+    "schedule_epochs": 5,
+    "drop_after_epochs": 0,
+    "late_lr_factor": 1.0,
+    "tuning": {
+      "aux_ramp_epochs": 1.0,
+      "ep_rank_weight": 0.05,
+      "reference_weight": 0.5,
+      "fatal_bce_weight": 1.0,
+      "comfort_bce_weight": 1.0
+    },
+    "seed": 20261029,
+    "base_lr": 5e-05,
+    "head_lr": 0.0001,
+    "effective_batch": 512,
+    "weights": {
+      "boundary": 0.05,
+      "ttc": 0.1,
+      "progress": 0.05
+    },
+    "mode": "clean",
+    "aux_ramp_epochs": 1.0,
+    "sampling": "balanced",
+    "balance_power": 1.0,
+    "weight_decay": 0.0005,
+    "EMA": 0.99
+  }
+}

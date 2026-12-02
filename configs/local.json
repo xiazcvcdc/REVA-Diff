@@ -1,0 +1,71 @@
+{
+  "data_root": "/path/to/navsim/dataset",
+  "artifact_root": "/path/to/reva/artifacts",
+  "output_root": "${ARTIFACT_ROOT}/REVA_diff_training",
+  "generator": {
+    "cache": "${ARTIFACT_ROOT}/g2_stage1_labels",
+    "epochs": 20,
+    "stop_after_epoch": 7,
+    "batch_size": 8,
+    "groups": 8,
+    "lr": 1e-06,
+    "seed": 0,
+    "score_workers": 32,
+    "workers": 4
+  },
+  "scorer": {
+    "world": "world",
+    "pretrain_epochs": 15,
+    "pretrain_selected_epoch": 15,
+    "finetune_epochs": 4,
+    "finetune_selected_epoch": 4,
+    "batch_size": 64,
+    "workers": 8
+  },
+  "comparator": {
+    "epochs": 4,
+    "lr": 0.0007,
+    "wd": 0.0005,
+    "batch": 256,
+    "dropout": 0.0,
+    "ratio": [
+      4,
+      1,
+      1
+    ],
+    "schedule": "constant",
+    "clip": 1.0,
+    "extra_rank": 0.25,
+    "seed": 20261113
+  },
+  "zero": {
+    "status": "selected",
+    "epochs": 4,
+    "config": {
+      "architecture": "gru",
+      "features": "dual",
+      "width": 128,
+      "dropout": 0.15,
+      "lr": 0.0015,
+      "weight_decay": 0.001,
+      "objective": "focal",
+      "mode": "rotate",
+      "miss": 0.5,
+      "seed": 20261114,
+      "mix": [
+        0.72,
+        0.2,
+        0.08
+      ]
+    },
+    "batch_size": 1024,
+    "clip": 5.0
+  },
+  "evaluation": {
+    "output": "${ARTIFACT_ROOT}/REVA_diff_official",
+    "cpu_workers": 32,
+    "sensor_workers": 6,
+    "score_workers": 32
+  },
+  "monitoring": "none"
+}

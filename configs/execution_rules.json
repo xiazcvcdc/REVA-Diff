@@ -1,0 +1,36 @@
+{
+  "root": {
+    "reference_rule": {
+      "road": "mix",
+      "NC": "half",
+      "TTC": "quarter",
+      "scale": 0.5,
+      "exactC": true,
+      "style": "progress",
+      "style_band": 0.05,
+      "road_alpha": 0.5
+    },
+    "execution_rule": {
+      "road": "half",
+      "NC": "quarter",
+      "TTC": "mix",
+      "scale": 0.5,
+      "exactC": true,
+      "style": "score",
+      "style_band": 0.0,
+      "TTC_alpha": 0.125
+    },
+    "family": "specialized"
+  },
+  "guard": {
+    "flow": "filter_all",
+    "NC": 0.25,
+    "TTC": 0.5,
+    "road": 0.5,
+    "lower": null,
+    "alarm_NC": 0.5,
+    "alarm_TTC": 0.0,
+    "alarm_road": 0.25,
+    "band": 0.1
+  }
+}

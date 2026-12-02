@@ -1,0 +1,11 @@
+{
+  "grid": {
+    "xmin": -16.0,
+    "xmax": 80.0,
+    "ymin": -32.0,
+    "ymax": 32.0,
+    "pixel": 0.25,
+    "bev_pixel": 0.5
+  },
+  "data_root": "${DATA_ROOT}"
+}

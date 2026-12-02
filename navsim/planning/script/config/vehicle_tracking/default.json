@@ -1,0 +1,18 @@
+{
+  "high_score": 0.5,
+  "low_score": 0.1,
+  "measurement_std": 0.9,
+  "acceleration_std": 2.0,
+  "initial_velocity_std": 10.0,
+  "mahalanobis_gate": 13.82,
+  "base_distance_gate": 3.0,
+  "max_distance_gate": 18.0,
+  "confirm_hits": 3,
+  "max_coast_seconds": 1.0,
+  "shape_alpha": 0.25,
+  "history_seconds": 2.5,
+  "max_velocity_std": 2.0,
+  "max_position_std": 1.5,
+  "velocity_disagreement": 2.0,
+  "static_upper_speed": 0.5
+}

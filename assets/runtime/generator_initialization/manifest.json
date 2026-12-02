@@ -1,0 +1,9 @@
+{
+  "schema": "g2_stage1_il_v1",
+  "g1_checkpoint": "${PACKAGE}/ckpts/policy_context.ckpt",
+  "g1_sha256": "aff32e837fe46b048677606d1eda9f6539c7d6e4693be80300e85f5e57e39092",
+  "backbone": "${PACKAGE}/ckpts/resnet34.a1_in1k/pytorch_model.bin",
+  "backbone_sha256": "f6c1d7785b5d0e796a83f9643fe2cb952ac95740daa9fb2d5c8c6514fdadaeb3",
+  "anchors": "${PACKAGE}/kmeans_navsim_traj_20.npy",
+  "anchors_sha256": "2d341e525d7882ee5e916c67d37bea571e4c793cf801f0fff3eff59d38b20d98"
+}

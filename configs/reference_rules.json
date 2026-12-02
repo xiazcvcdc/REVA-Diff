@@ -1,0 +1,34 @@
+{
+  "root": {
+    "reference_rule": {
+      "road": "cap",
+      "NC": "half",
+      "TTC": "keep",
+      "scale": 0.5,
+      "exactC": true,
+      "style": "score",
+      "style_band": 0
+    },
+    "execution_rule": {
+      "road": "half",
+      "NC": "quarter",
+      "TTC": "quarter",
+      "scale": 0.5,
+      "exactC": true,
+      "style": "score",
+      "style_band": 0
+    },
+    "family": "previous_best"
+  },
+  "guard": {
+    "flow": "repair_soft",
+    "NC": 0.0,
+    "TTC": 0.25,
+    "road": 0.25,
+    "lower": null,
+    "alarm_NC": 0.5,
+    "alarm_TTC": 0.25,
+    "alarm_road": 0.5,
+    "band": 0.2
+  }
+}

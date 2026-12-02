@@ -1,0 +1,8 @@
+{
+  "bank_id": "29073eef11ba5157ad09965124cb4ed437ff55d837de84c3173ef6161ecafbcf",
+  "signature": "f501ce700cd6d97447643eb31d8dadaef043ad047c4076707a1ebcc7111b0ead",
+  "labels_sha256": "a7af4dc3df22bb606abaa697482b6f3ded0b7776451ad2bb3083bd4c6cd42ae1",
+  "groups": 309864,
+  "clusters": 20,
+  "smoke": false
+}

@@ -1,0 +1,62 @@
+{
+  "cache": "${ARTIFACT_ROOT}/joint_selector_dataset",
+  "data_root": "${DATA_ROOT}",
+  "g2_checkpoint": "${ARTIFACT_ROOT}/g2_full_selector_evaluation/selected_g2.ckpt",
+  "selector_checkpoint": "ckpts/diffusiondrivev2_sel.ckpt",
+  "seed": 20261024,
+  "groups": 40,
+  "validation_log_fraction": 0.1,
+  "hard_samples": {
+    "generate_lateral": true,
+    "generate_longitudinal": true,
+    "use_lateral": false,
+    "use_longitudinal": false,
+    "lateral_offsets_m": [
+      -0.8,
+      -0.3,
+      0.3,
+      0.8
+    ],
+    "longitudinal_scales": [
+      0.8,
+      0.9,
+      1.1,
+      1.2
+    ]
+  },
+  "model": {
+    "architecture": "full",
+    "temporal_dim": 128,
+    "temporal_layers": 2,
+    "temporal_heads": 4,
+    "dropout": 0.1,
+    "use_temporal": true,
+    "use_footprint": true,
+    "use_context": true
+  },
+  "loss": {
+    "sub": 1.0,
+    "pdms": 1.0,
+    "zero": 0.5,
+    "list": 0.5,
+    "pair": 0.2,
+    "epsilon_rank": 0.01,
+    "temperature": 0.1,
+    "pair_threshold": 0.02,
+    "pair_margin": 0.02
+  },
+  "training": {
+    "epochs": 20,
+    "batch_size": 4,
+    "workers": 2,
+    "lr": 5e-05,
+    "weight_decay": 0.0001,
+    "groups_per_scene": 2,
+    "validation_groups": [
+      0
+    ],
+    "full_validation_every": 5,
+    "checkpoint_every": 100,
+    "ema_decay": 0.999
+  }
+}

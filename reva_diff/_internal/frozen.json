@@ -1,0 +1,32 @@
+{
+  "name": "REVA_diff",
+  "schema": "REVA_diff_local_frozen_v1",
+  "created": "2026-11-19",
+  "repository": "${PACKAGE}",
+  "data_root": "${DATA_ROOT}",
+  "result": {
+    "PDMS": 94.98007604509844,
+    "frames": 12146,
+    "offline_reference": 94.96332790175654,
+    "independent_blind_test": false,
+    "input_ready_latency_mean_ms": 69.38924331009174,
+    "latency_p95_ms": 83.02446900052018
+  },
+  "weights": {
+    "generator": "${PACKAGE}/weights/generator.ckpt",
+    "scorer": "${PACKAGE}/weights/scorer.ckpt"
+  },
+  "official_hashes": {
+    "${PACKAGE}/weights/generator.ckpt": "9ee491b8e7efc3f45e0fb50bb1b73797ae5d7708fc77348384598d5fc20b12e9",
+    "${PACKAGE}/weights/scorer.ckpt": "adf0c17be6281c8ac06f619f84df89711ab7af8344e7b8906bd26529ab784ec7"
+  },
+  "runtime_metadata": [
+    "${PACKAGE}/assets/runtime/sensor_metadata/test_index.json",
+    "${PACKAGE}/assets/runtime/generator_metadata/index.json",
+    "${PACKAGE}/assets/runtime/generator_initialization/manifest.json"
+  ],
+  "generator_seed": 20261024,
+  "noise_seed": 20261026,
+  "notes": "Local adapter. No model/rule changes; frozen weights remain on SSD. Original official engine handles online raw sensors; audit cache is post-plan only.",
+  "source_runtime_hashes": {}
+}
