@@ -73,11 +73,9 @@ The historical released configuration was selected during NAVTEST development.
 
 ## Qualitative comparison
 
-<p align="center">
-  <a href="./assets/qualitative_comparison.png">
-    <img src="./assets/qualitative_comparison_preview.jpg" alt="REVA-Diff and DiffusionDriveV2 on four selected sequences" width="100%">
-  </a>
-</p>
+![REVA-Diff and DiffusionDriveV2 on four selected sequences](https://cdn.jsdelivr.net/gh/xiazcvcdc/REVA-Diff@feb9e63/assets/qualitative_comparison_preview.jpg)
+
+[Full-resolution PNG](assets/qualitative_comparison.png)
 
 **Blue: REVA-Diff; orange: DiffusionDriveV2.** Selected examples show improved
 collision/TTC avoidance and road compliance. Each observation has a separate
