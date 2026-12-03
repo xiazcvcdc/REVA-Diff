@@ -23,7 +23,7 @@ Set `data_root` and `artifact_root` in `configs/local.json`:
 `data_root` contains `maps/`, `navsim_logs/{trainval,test}/` and
 `sensor_blobs/{trainval,test}/`. Use a local SSD for `artifact_root`.
 Download `generator.ckpt`, `scorer.ckpt`, `generator_initialization.ckpt` and
-`scene_pretrained.ckpt` from [Hugging Face](https://huggingface.co/xiazcvcd/REVA-Diff)
+`scene_pretrained.ckpt` from [Hugging Face](https://huggingface.co/xiazcvcdc/REVA-Diff)
 into `weights/`.
 
 ## Run
