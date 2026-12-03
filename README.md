@@ -1,7 +1,7 @@
 # REVA-Diff
 
 Two-stage diffusion planning with reference/execution scoring and scene-aware trajectory selection.
-The released checkpoints reproduce **94.980076 PDMS** on NAVSIM v1 NAVTEST.
+The released checkpoints achieve **95.0 PDMS** on NAVSIM v1 NAVTEST.
 
 ## Setup
 
@@ -67,13 +67,17 @@ better. EP denotes ego progress and DAC denotes drivable-area compliance.
 | DriveZero | Technical report 2026 | 93.1 | 99.2 | 94.8 |
 | **REVA-Diff (ours)** | — | 92.6 | 99.2 | **95.0** |
 
-REVA-Diff achieves **95.0 PDMS** (94.980076 before rounding), with strong progress
+REVA-Diff achieves **95.0 PDMS**, with strong progress
 and road compliance. Baselines are reported results, not matched-compute reruns.
 The historical released configuration was selected during NAVTEST development.
 
 ## Qualitative comparison
 
-[![REVA-Diff and DiffusionDriveV2 on four selected sequences](assets/qualitative_comparison.png)](assets/qualitative_comparison.png)
+<p align="center">
+  <a href="./assets/qualitative_comparison.png">
+    <img src="./assets/qualitative_comparison_preview.jpg" alt="REVA-Diff and DiffusionDriveV2 on four selected sequences" width="100%">
+  </a>
+</p>
 
 **Blue: REVA-Diff; orange: DiffusionDriveV2.** Selected examples show improved
 collision/TTC avoidance and road compliance. Each observation has a separate
